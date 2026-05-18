@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "titulo": "Las aventuras de maricon",
+    "autor": "Yo",
+    "anoPub": 2000,
+    "categoria": "FANTASIA",
+    "estado": false
+  },
+  {
+    "id": 2,
+    "titulo": "hola",
+    "autor": "hola",
+    "anoPub": 1900,
+    "categoria": "FANTASIA",
+    "estado": false
+  },
+  {
+    "id": 3,
+    "titulo": "que",
+    "autor": "si",
+    "anoPub": 2000,
+    "categoria": "FANTASIA",
+    "estado": false
+  },
+  {
+    "id": 4,
+    "titulo": "si",
+    "autor": "no",
+    "anoPub": 2007,
+    "categoria": "FANTASIA",
+    "estado": true
+  }
+]

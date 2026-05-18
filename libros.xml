@@ -1,0 +1,164 @@
+<GestorLibros>
+  <libros>
+    <libro>
+      <id>1</id>
+      <titulo>1984</titulo>
+      <autor>George Orwell</autor>
+      <anoPub>1949</anoPub>
+      <categoria>FICCION</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>2</id>
+      <titulo>El Quijote</titulo>
+      <autor>Miguel de Cervantes</autor>
+      <anoPub>1605</anoPub>
+      <categoria>FICCION</categoria>
+      <estado>false</estado>
+    </libro>
+    <libro>
+      <id>3</id>
+      <titulo>Breve historia del tiempo</titulo>
+      <autor>Stephen Hawking</autor>
+      <anoPub>1988</anoPub>
+      <categoria>CIENCIA</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>4</id>
+      <titulo>Sapiens</titulo>
+      <autor>Yuval Noah Harari</autor>
+      <anoPub>2011</anoPub>
+      <categoria>HISTORIA</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>5</id>
+      <titulo>Dracula</titulo>
+      <autor>Bram Stoker</autor>
+      <anoPub>1897</anoPub>
+      <categoria>TERROR</categoria>
+      <estado>false</estado>
+    </libro>
+    <libro>
+      <id>6</id>
+      <titulo>Orgullo y prejuicio</titulo>
+      <autor>Jane Austen</autor>
+      <anoPub>1813</anoPub>
+      <categoria>ROMANCE</categoria>
+      <estado>false</estado>
+    </libro>
+    <libro>
+      <id>7</id>
+      <titulo>El nombre de la rosa</titulo>
+      <autor>Umberto Eco</autor>
+      <anoPub>1980</anoPub>
+      <categoria>SUSPENSE</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>8</id>
+      <titulo>El Hobbit</titulo>
+      <autor>J.R.R. Tolkien</autor>
+      <anoPub>1937</anoPub>
+      <categoria>FANTASIA</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>9</id>
+      <titulo>La sombra del viento</titulo>
+      <autor>Carlos Ruiz Zafon</autor>
+      <anoPub>2001</anoPub>
+      <categoria>FICCION</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>10</id>
+      <titulo>Los pilares de la Tierra</titulo>
+      <autor>Ken Follett</autor>
+      <anoPub>1989</anoPub>
+      <categoria>HISTORIA</categoria>
+      <estado>false</estado>
+    </libro>
+    <libro>
+      <id>11</id>
+      <titulo>El resplandor</titulo>
+      <autor>Stephen King</autor>
+      <anoPub>1977</anoPub>
+      <categoria>TERROR</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>12</id>
+      <titulo>La chica del tren</titulo>
+      <autor>Paula Hawkins</autor>
+      <anoPub>2015</anoPub>
+      <categoria>SUSPENSE</categoria>
+      <estado>false</estado>
+    </libro>
+    <libro>
+      <id>13</id>
+      <titulo>Rayuela</titulo>
+      <autor>Julio Cortazar</autor>
+      <anoPub>1963</anoPub>
+      <categoria>FICCION</categoria>
+      <estado>false</estado>
+    </libro>
+    <libro>
+      <id>14</id>
+      <titulo>Fahrenheit 451</titulo>
+      <autor>Ray Bradbury</autor>
+      <anoPub>1953</anoPub>
+      <categoria>FICCION</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>15</id>
+      <titulo>El amor en los tiempos del colera</titulo>
+      <autor>Gabriel Garcia Marquez</autor>
+      <anoPub>1985</anoPub>
+      <categoria>ROMANCE</categoria>
+      <estado>false</estado>
+    </libro>
+    <libro>
+      <id>16</id>
+      <titulo>Cosmos</titulo>
+      <autor>Carl Sagan</autor>
+      <anoPub>1980</anoPub>
+      <categoria>CIENCIA</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>17</id>
+      <titulo>Historia de Espana contada para escepticos</titulo>
+      <autor>Juan Eslava Galan</autor>
+      <anoPub>1995</anoPub>
+      <categoria>HISTORIA</categoria>
+      <estado>false</estado>
+    </libro>
+    <libro>
+      <id>18</id>
+      <titulo>It</titulo>
+      <autor>Stephen King</autor>
+      <anoPub>1986</anoPub>
+      <categoria>TERROR</categoria>
+      <estado>false</estado>
+    </libro>
+    <libro>
+      <id>19</id>
+      <titulo>El juego de Ender</titulo>
+      <autor>Orson Scott Card</autor>
+      <anoPub>1985</anoPub>
+      <categoria>FANTASIA</categoria>
+      <estado>true</estado>
+    </libro>
+    <libro>
+      <id>20</id>
+      <titulo>El codigo Da Vinci</titulo>
+      <autor>Dan Brown</autor>
+      <anoPub>2003</anoPub>
+      <categoria>SUSPENSE</categoria>
+      <estado>true</estado>
+    </libro>
+  </libros>
+</GestorLibros>
